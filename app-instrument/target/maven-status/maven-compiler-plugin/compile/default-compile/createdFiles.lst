@@ -1,0 +1,4 @@
+com/example/agent/InstrumentationAgent$DiscountAdvice.class
+com/example/agent/InstrumentationAgent.class
+com/example/agent/CalculateTotalFix.class
+com/example/app/Main.class
